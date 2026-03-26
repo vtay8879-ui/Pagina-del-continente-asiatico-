@@ -1,0 +1,88 @@
+body{
+    background: url(../Imagenes/5.jpg) ; 
+    background-repeat: no-repeat ; 
+    background-position: center ; 
+    background-attachment: fixed ; 
+
+
+} 
+div{
+
+    width: 90% ; 
+    background: #fffd95 ; 
+    margin: 25px ; 
+    padding: 20px ; 
+    border: 10px dashed #8bd8ff ; 
+
+
+}
+h1{
+    color: #ffee00; 
+    text-align: center; 
+    font-size: 45px; 
+    font-family: "arial"; 
+
+
+}
+h2{
+    color: #ffa703; 
+    text-align: left; 
+    font-size: 45px; 
+    font-family: "arial"; 
+    
+
+}
+h3{
+    color: #e49012; 
+    text-align: left; 
+    font-size: 45px; 
+    font-family: "arial"; 
+
+
+}
+p{
+    color: rgb(175, 93, 5); 
+    text-align: justify; 
+    font-size: 18px; 
+    font-family: "georgia"; 
+
+
+}
+img{
+    width: 350px; 
+    height: 250px; 
+    margin: 10px; 
+    align-items: center; 
+    border-radius: 250px; 
+    border: 10px double #ebf743; 
+    
+
+}
+a{
+
+    font-size: 25px; 
+    text-decoration: none;
+    margin: 30px;
+    background: #c5e43f;
+    padding: 30px; 
+    display: inline-block; 
+    color: black; 
+    box-shadow: 0px 3px 0px rgb(228, 186, 70); 
+
+
+
+}
+a:hover{
+    box-shadow: 4px 4px 4px rgb(231, 212, 72);
+    background: rgb(176, 222, 97);
+    color: rgb(75, 203, 242);
+
+
+}
+a:active{
+    box-shadow: none;
+    background: #D4BE33;
+    color: aqua;
+
+}
+
